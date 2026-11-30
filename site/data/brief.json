@@ -1,6 +1,6 @@
 {
- "date": "2026-11-27",
- "generated_at": "2026-11-27T10:26:07+01:00",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T10:41:58+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,74 +10,74 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "ECB Consumer Expectations Survey results – October 2026 (en anglais)",
-     "sources": [
-      {
-       "name": "BCE",
-       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
-      }
-     ]
-    },
-    {
-     "text": "China Bank Bond Spreads Head for Biggest Jump in Over Two Years (en anglais)",
+     "text": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-bank-bond-spreads-head-for-biggest-jump-in-over-two-years"
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike"
       }
      ]
     },
     {
-     "text": "Macron s'agace à Bruxelles, data centers dans l'espace... Le journal de l'éco du 27 novembre",
+     "text": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks"
+      }
+     ]
+    },
+    {
+     "text": "Morning Meeting : BCE, qu'attendre de Pablo Hernández de Cos ? - 30/11",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/macron-s-agace-a-bruxelles-data-centers-dans-l-espace-le-journal-de-l-eco-du-27-novembre_EN-202611270299.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-bce-qu-attendre-de-pablo-hernandez-se-cos-30-11_EN-202611300317.html"
       }
      ]
     },
     {
-     "text": "Spain’s Pablo Hernández de Cos set to lead European Central Bank (en anglais)",
+     "text": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations (en anglais)",
      "sources": [
       {
        "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
+       "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
       }
      ]
     },
     {
-     "text": "Jézabel Couppey-Soubeyran, économiste : « Pour mettre la politique monétaire au service de la transition écologique, c’est un “pic-vert” qu’il faut à la tête de la BCE »",
+     "text": "Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche (en anglais)",
      "sources": [
       {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/idees/article/2026/11/27/jezabel-couppey-soubeyran-economiste-pour-mettre-la-politique-monetaire-au-service-de-la-transition-ecologique-c-est-un-pic-vert-qu-il-faut-a-la-tete-de-la-bce_6815809_3232.html"
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/eda79566-017a-479b-aef5-e9c60104d05e?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "text": "Ghana Buys Back $1.1 Billion Domestic Bonds to Boost Confidence (en anglais)",
+     "text": "Gold Steadies as Risk Appetite Recovers Before US Jobs Data (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-26/ghana-buys-back-1-1-billion-domestic-bonds-to-boost-confidence"
+       "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data"
       }
      ]
     },
     {
-     "text": "Présidentielle 2027 : Marine Le Pen courtise les PME avec un nouveau projet de réforme fiscale",
+     "text": "A stock-market bottom could be forming — but the Fed remains a wild card (en anglais)",
      "sources": [
       {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/11/26/presidentielle-2027-marine-le-pen-courtise-les-pme-avec-un-nouveau-projet-de-reforme-fiscale_6815572_823448.html"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "A la tête de la BCE, un trio fraîchement nommé pour protéger l’Europe de l’inflation… et peut-être la France d’une attaque sur les marchés",
+     "text": "UK housebuilders embark on share buyback spree (en anglais)",
      "sources": [
       {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/26/a-la-tete-de-la-bce-un-trio-fraichement-nomme-pour-proteger-l-europe-de-l-inflation-et-peut-etre-la-france-d-une-attaque-sur-les-marches_6815550_3234.html"
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1"
       }
      ]
     }
@@ -87,20 +87,65 @@
    "title": "Économie",
    "points": [
     {
-     "text": "Les Experts : Quels sont les enjeux économiques de la présidentielle de 2027 ? - 27/11",
+     "text": "Les Experts : La France est entrée officiellement en récession - 30/11",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-quels-sont-les-enjeux-economiques-de-la-presidentielle-de-2027-27-11_EN-202611270417.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-la-france-est-entree-officiellement-en-recession-30-11_EN-202611300334.html"
       }
      ]
     },
     {
-     "text": "Odd Lots: Weber’s Vision for an Affordability Agenda (Podcast) (en anglais)",
+     "text": "En portefeuille : Icape et LDC - 30/11",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/audio/2026-11-27/odd-lots-weber-s-vision-for-an-affordability-agenda-podcast"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/en-portefeuille-icape-et-ldc-30-11_EN-202611300327.html"
+      }
+     ]
+    },
+    {
+     "text": "Morning Meeting : L'inflation surprend à la baisse en France et en Espagne - 30/11",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-l-inflation-surprend-a-la-baisse-en-france-et-en-espagne-30-11_EN-202611300320.html"
+      }
+     ]
+    },
+    {
+     "text": "L'Espagne vire à droite, récession en France... le journal de l'éco du 30 novembre",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/l-espagne-vire-a-droite-recession-en-france-le-journal-de-l-eco-du-30-novembre_EN-202611300227.html"
+      }
+     ]
+    },
+    {
+     "text": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html"
+      }
+     ]
+    },
+    {
+     "text": "Even the price of toys is on the rise. How Americans are scaling back holiday plans (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html"
+      }
+     ]
+    },
+    {
+     "text": "The S&P 500 is in a correction. Bear markets and recessions don't always follow (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
       }
      ]
     },
@@ -112,51 +157,6 @@
        "url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html"
       }
      ]
-    },
-    {
-     "text": "L'emploi salarié se stabilise au troisième trimestre mais reste en recul sur un an pour le septième trimestre consécutif",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/emploi/l-emploi-salarie-se-stabilise-au-troisieme-trimestre-mais-reste-en-recul-sur-un-an-pour-le-septieme-trimestre-consecutif_AD-202611270397.html"
-      }
-     ]
-    },
-    {
-     "text": "Emmanuel Lechypre face à Marc Fiorentino : Droits de douane, bonne ou mauvaise nouvelle ? - 27/11",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/emmanuel-lechypre-face-a-marc-fiorentino-droits-de-douane-bonne-ou-mauvaise-nouvelle-27-11_EN-202611270370.html"
-      }
-     ]
-    },
-    {
-     "text": "L'inflation ralentit à 2,9 % sur un an en novembre: les prix ont baissé de 0,7% par rapport à octobre",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/l-inflation-ralentit-a-2-9-sur-un-an-en-novembre-les-prix-ont-baisse-de-0-7-par-rapport-a-octobre_AD-202611270367.html"
-      }
-     ]
-    },
-    {
-     "text": "L'économie française va encore plus mal que prévu: le PIB a finalement reculé de 0,2% au troisième trimestre et la menace d'une récession se précise",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/economie-social/france/l-economie-francaise-va-encore-plus-mal-que-prevu-le-pib-a-finalement-recule-de-0-2-au-troisieme-trimestre-et-la-menace-d-une-recession-se-precise_AD-202611270343.html"
-      }
-     ]
-    },
-    {
-     "text": "Éric Hémar (ID Logistics) : ID Logistics s'affiche en forte croissance - 27/11",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/eric-hemar-id-logistics-id-logistics-s-affiche-en-forte-croissance-27-11_EN-202611270277.html"
-      }
-     ]
     }
    ]
   },
@@ -164,47 +164,29 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "US tech stocks set to jump at open as volatile trading continues (en anglais)",
+     "text": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026"
+      }
+     ]
+    },
+    {
+     "text": "Le géant chinois cherchait un site \"clé en main\": comment BYD a jeté son dévolu sur la France pour implanter sa nouvelle usine automobile européenne",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/entreprises/industries/le-geant-chinois-cherchait-un-site-cle-en-main-comment-byd-a-jete-son-devolu-sur-la-france-pour-implanter-sa-nouvelle-usine-automobile-europeenne_AV-202611300285.html"
+      }
+     ]
+    },
+    {
+     "text": "US tech stocks rise in latest market swing (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
        "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Japan Tobacco Climbs on Potential Imperial Brands Takeover (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-27/japan-tobacco-shares-climb-on-potential-imperial-brands-takeover"
-      }
-     ]
-    },
-    {
-     "text": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html"
-      }
-     ]
-    },
-    {
-     "text": "It’s an earnings bubble, not a valuation bubble (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/511cf4f3-36ea-47a8-9c0b-96e0f8137a9f?syn-25a6b1a6=1"
       }
      ]
     }
@@ -214,74 +196,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Isabella Weber’s Vision for an Affordability Agenda (en anglais)",
+     "text": "Louis-Vincent Gave on the New State of US-China Relations (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-27/isabella-weber-s-vision-for-an-affordability-agenda"
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230"
       }
      ]
     },
     {
-     "text": "Dubai Stocks Erase Wartime Losses to Become a Top Gulf Performer (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-27/dubai-stocks-erase-wartime-losses-to-become-a-top-gulf-performer"
-      }
-     ]
-    },
-    {
-     "text": "L'intégrale de Good Morning Market du vendredi 27 novembre",
+     "text": "L'intégrale de Good Morning Market du lundi 30 novembre",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/l-integrale-de-good-morning-market-du-vendredi-27-novembre_EN-202611270387.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/l-integrale-de-good-morning-market-du-lundi-30-novembre_EN-202611300328.html"
       }
      ]
     },
     {
-     "text": "Chinese shares soar after Beijing signals more support (en anglais)",
+     "text": "US tech stocks set to rise at end of bruising month (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/fedc6392-ad25-43e4-9d9f-20216cbf331e?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "text": "Morning Meeting : Bourse, le portefeuille idéal pour la fin d'année - 27/11",
+     "text": "Markets threaten to force hand of policymakers and companies (en anglais)",
      "sources": [
       {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-bourse-le-portefeuille-ideal-pour-la-fin-d-annee-27-11_EN-202611270386.html"
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "text": "Hong Kong Dollar Hits Six-Month High as Funding Costs Climb (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-27/hong-kong-dollar-hits-six-month-high-as-funding-costs-climb"
-      }
-     ]
-    },
-    {
-     "text": "Qatar’s LNG Export Push Provides Lifeline to South Asian Buyers (en anglais)",
+     "text": "China Halts Real-Time ETF Data That Tracked State Buying (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-27/qatar-s-lng-export-push-provides-lifeline-to-south-asian-buyers"
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying"
       }
      ]
     },
     {
-     "text": "China’s CNGR Weighs Building an Aluminum Smelter in Indonesia (en anglais)",
+     "text": "Rheinmetall Completes First German-Made F-35 Center Fuselage (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cngr-weighs-building-an-aluminum-smelter-in-indonesia"
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/rheinmetall-completes-first-german-made-f-35-center-fuselage"
+      }
+     ]
+    },
+    {
+     "text": "UK Shares Climb as Global Risk Appetite Returns (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns"
+      }
+     ]
+    },
+    {
+     "text": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support"
       }
      ]
     }
