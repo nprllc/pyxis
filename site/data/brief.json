@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T10:41:58+01:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T11:49:11+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,29 +10,65 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike (en anglais)",
+     "text": "Euro zone inflation eases from three-year high — but rate hike still looms (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike"
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
       }
      ]
     },
     {
-     "text": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks"
-      }
-     ]
-    },
-    {
-     "text": "Morning Meeting : BCE, qu'attendre de Pablo Hernández de Cos ? - 30/11",
+     "text": "Un point de chute à Davos plutôt qu'à l'Élysée: après la BCE, Christine Lagarde va prendre la tête du Forum économique mondial",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-bce-qu-attendre-de-pablo-hernandez-se-cos-30-11_EN-202611300317.html"
+       "url": "https://www.bfmtv.com/economie/international/un-point-de-chute-a-davos-plutot-qu-a-l-elysee-apres-la-bce-christine-lagarde-va-prendre-la-tete-du-forum-economique-mondial_AD-202612010400.html"
+      }
+     ]
+    },
+    {
+     "text": "Options Traders Doubt Dollar’s Rally Will Last Much Longer (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/currency-traders-doubt-dollar-s-rally-will-last-much-longer"
+      }
+     ]
+    },
+    {
+     "text": "Top Economists See Bigger India Rate Hike on GDP, Inflation (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation"
+      }
+     ]
+    },
+    {
+     "text": "Stock Market Today: Dow, S&P Live Updates for December 1, 2026 (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates"
+      }
+     ]
+    },
+    {
+     "text": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament (en anglais)",
+     "sources": [
+      {
+       "name": "BCE",
+       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+      }
+     ]
+    },
+    {
+     "text": "India’s economy expands 7.9%, making room for a central bank rate hike (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
       }
      ]
     },
@@ -44,42 +80,6 @@
        "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
       }
      ]
-    },
-    {
-     "text": "Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/eda79566-017a-479b-aef5-e9c60104d05e?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Gold Steadies as Risk Appetite Recovers Before US Jobs Data (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data"
-      }
-     ]
-    },
-    {
-     "text": "A stock-market bottom could be forming — but the Fed remains a wild card (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "UK housebuilders embark on share buyback spree (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1"
-      }
-     ]
     }
    ]
   },
@@ -87,74 +87,29 @@
    "title": "Économie",
    "points": [
     {
-     "text": "Les Experts : La France est entrée officiellement en récession - 30/11",
+     "text": "L'inflation ralentit à 3,7% dans la zone euro: les prix de l'énergie s'adoucissent, avant une hausse attendue de ceux de l'alimentation en 2027",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-la-france-est-entree-officiellement-en-recession-30-11_EN-202611300334.html"
+       "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-inflation-ralentit-a-3-7-dans-la-zone-euro-les-prix-de-l-energie-s-adoucissent-avant-une-hausse-attendue-de-ceux-de-l-alimentation-en-2027_AV-202612010425.html"
       }
      ]
     },
     {
-     "text": "En portefeuille : Icape et LDC - 30/11",
+     "text": "Les Experts : Espagne, majorité absolue pour la droite/extrême droite - 01/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/en-portefeuille-icape-et-ldc-30-11_EN-202611300327.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-espagne-majorite-absolue-pour-la-droite-extreme-droite-01-12_EN-202612010356.html"
       }
      ]
     },
     {
-     "text": "Morning Meeting : L'inflation surprend à la baisse en France et en Espagne - 30/11",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/morning-meeting-l-inflation-surprend-a-la-baisse-en-france-et-en-espagne-30-11_EN-202611300320.html"
-      }
-     ]
-    },
-    {
-     "text": "L'Espagne vire à droite, récession en France... le journal de l'éco du 30 novembre",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/l-espagne-vire-a-droite-recession-en-france-le-journal-de-l-eco-du-30-novembre_EN-202611300227.html"
-      }
-     ]
-    },
-    {
-     "text": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
+     "text": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html"
-      }
-     ]
-    },
-    {
-     "text": "Even the price of toys is on the rise. How Americans are scaling back holiday plans (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html"
-      }
-     ]
-    },
-    {
-     "text": "The S&P 500 is in a correction. Bear markets and recessions don't always follow (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
-      }
-     ]
-    },
-    {
-     "text": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html"
+       "url": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html"
       }
      ]
     }
@@ -164,29 +119,29 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO (en anglais)",
+     "text": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo"
       }
      ]
     },
     {
-     "text": "Le géant chinois cherchait un site \"clé en main\": comment BYD a jeté son dévolu sur la France pour implanter sa nouvelle usine automobile européenne",
+     "text": "Micron’s stock took a beating in November. Here’s how December could change its fortunes. (en anglais)",
      "sources": [
       {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/industries/le-geant-chinois-cherchait-un-site-cle-en-main-comment-byd-a-jete-son-devolu-sur-la-france-pour-implanter-sa-nouvelle-usine-automobile-europeenne_AV-202611300285.html"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "US tech stocks rise in latest market swing (en anglais)",
+     "text": "LVMH Names New Louis Vuitton CEO as It Deals With China Rut (en anglais)",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
       }
      ]
     }
@@ -196,74 +151,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Louis-Vincent Gave on the New State of US-China Relations (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230"
-      }
-     ]
-    },
-    {
-     "text": "L'intégrale de Good Morning Market du lundi 30 novembre",
+     "text": "L'intégrale de Tout pour investir du mardi 1er décembre",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/l-integrale-de-good-morning-market-du-lundi-30-novembre_EN-202611300328.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/l-integrale-de-tout-pour-investir-du-mardi-1er-decembre_EN-202612010424.html"
       }
      ]
     },
     {
-     "text": "US tech stocks set to rise at end of bruising month (en anglais)",
+     "text": "Le coffre-fort : Matéis Mouflet - Point sur l'or, à la croisée des chemins ? - 01/12",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-coffre-fort-mateis-mouflet-point-sur-l-or-a-la-croisee-des-chemins-01-12_EN-202612010419.html"
       }
      ]
     },
     {
-     "text": "Markets threaten to force hand of policymakers and companies (en anglais)",
+     "text": "2 milliards de dollars investis il y a 3 ans et puis plus rien: après presque un siècle en Allemagne, Ford va fermer sa dernière usine de production de voitures",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/entreprises/industries/2-milliards-de-dollars-investis-il-y-a-3-ans-et-puis-plus-rien-apres-pres-d-un-siecle-en-allemagne-ford-va-fermer-sa-derniere-usine-de-production-de-voitures_AV-202612010411.html"
       }
      ]
     },
     {
-     "text": "China Halts Real-Time ETF Data That Tracked State Buying (en anglais)",
+     "text": "Le placement à suivre : Julien Nebenzahl - Réagir face à l'anéantissement d'un actif - 01/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-placement-a-suivre-julien-nebenzahl-reagir-face-a-l-aneantissement-d-un-actif-01-12_EN-202612010409.html"
+      }
+     ]
+    },
+    {
+     "text": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "La boîte à outils : Vincent Roger - Private equity, investir dans la nouvelle ère - 01/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/la-boite-a-outils-vincent-roger-private-equity-investir-dans-la-nouvelle-ere-01-12_EN-202612010401.html"
+      }
+     ]
+    },
+    {
+     "text": "Memory Selloff Gives Investors a Shot at Market’s High Flyers (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers"
       }
      ]
     },
     {
-     "text": "Rheinmetall Completes First German-Made F-35 Center Fuselage (en anglais)",
+     "text": "Hugh Jackman finds a buyer for New York apartment listed for $29 million (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-30/rheinmetall-completes-first-german-made-f-35-center-fuselage"
-      }
-     ]
-    },
-    {
-     "text": "UK Shares Climb as Global Risk Appetite Returns (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns"
-      }
-     ]
-    },
-    {
-     "text": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories"
       }
      ]
     }
