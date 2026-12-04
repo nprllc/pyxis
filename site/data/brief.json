@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T07:51:34+01:00",
+ "generated_at": "2026-12-04T18:02:08+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,74 +10,74 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Donald Trump assure que le patron de la Fed aurait évoqué des \"chiffres de l'emploi comme on n'en a jamais vu\": à une semaine d’une décision très attendue sur les taux d’intérêt, le président américain affirme avoir reçu",
+     "text": "Le Club : David Lisnard vraiment à l'origine de la détente des taux français ? – 04/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/donald-trump-assure-que-le-patron-de-la-fed-aurait-evoque-des-chiffres-de-l-emploi-comme-on-n-en-a-jamais-vu-a-une-semaine-d-une-decision-tres-attendue-sur-les-taux-d-interet-le-president-americain-affirme-avoir-recu-un-appel-de-kevin-warsh_AD-202612040170.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/le-club-david-lisnard-vraiment-a-l-origine-de-la-detente-des-taux-francais-04-12_EN-202612040666.html"
       }
      ]
     },
     {
-     "text": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise (en anglais)",
+     "text": "Hassett ‘Intrigued’ by Idea Rate Cuts Could Lower Inflation (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation"
+      }
+     ]
+    },
+    {
+     "text": "Treasury yields are falling Friday, but don’t blame the ugly jobs report (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed (en anglais)",
      "sources": [
       {
        "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
       }
      ]
     },
     {
-     "text": "Indian Bonds Drop as RBI Surprises With 50-Basis-Point Rate Hike (en anglais)",
+     "text": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html"
+      }
+     ]
+    },
+    {
+     "text": "Les investisseurs attendaient plus de 80.000 créations nettes: 6.000 emplois ont finalement été détruits en novembre aux États-Unis mais le taux de chômage recule à 4%",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/emploi/les-investisseurs-attendaient-plus-de-80-000-creations-nettes-6-000-emplois-ont-finalement-ete-detruits-en-novembre-aux-etats-unis-mais-le-taux-de-chomage-recule-a-4_AD-202612040554.html"
+      }
+     ]
+    },
+    {
+     "text": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
       }
      ]
     },
     {
-     "text": "Gold has taken a turn for the weird (en anglais)",
+     "text": "Trump says he received phone call from Warsh ahead of Fed meeting (en anglais)",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "PBOC Boosts Year-End Liquidity Support to Spur Growth, Ease Risk (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk"
-      }
-     ]
-    },
-    {
-     "text": "Inflation Dip Gives Philippine Central Bank Room to Slow Hikes (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat"
-      }
-     ]
-    },
-    {
-     "text": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path"
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
       }
      ]
     }
@@ -87,11 +87,47 @@
    "title": "Économie",
    "points": [
     {
-     "text": "31 milliards de dollars pourraient être remboursés: deux entreprises américaines saisissent la justice pour que les importateurs récupèrent des droits de douane imposés par Donald Trump",
+     "text": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"
+      }
+     ]
+    },
+    {
+     "text": "L'éco du monde : Le rapport sur l'emploi publié ! – 04/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/31-milliards-de-dollars-pourraient-etre-rembourses-deux-entreprises-americaines-saisissent-la-justice-pour-que-les-importateurs-recuperent-des-droits-de-douane-imposes-par-donald-trump_AD-202612040131.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-le-rapport-sur-l-emploi-publie-04-12_EN-202612040626.html"
+      }
+     ]
+    },
+    {
+     "text": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+      }
+     ]
+    },
+    {
+     "text": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+      }
+     ]
+    },
+    {
+     "text": "Gold Trims Losses as Yields Fall After Surprise Drop in US Jobs (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand"
       }
      ]
     },
@@ -112,15 +148,6 @@
        "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"
       }
      ]
-    },
-    {
-     "text": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
-      }
-     ]
     }
    ]
   },
@@ -128,20 +155,38 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "EU Revamps Merger Guidelines to Allow More Big Deals to Rival US, China (en anglais)",
+     "text": "Nvidia : un report de résultats qui pèse sur le titre – 04/12",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/nvidia-un-report-de-resultats-qui-pese-sur-le-titre-04-12_EN-202612040620.html"
       }
      ]
     },
     {
-     "text": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry (en anglais)",
+     "text": "Le Black Friday n'aura pas réussi à \"inverser la tendance\": les revenus des commerces ont baissé de 1,7% en novembre par rapport à l'an dernier",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/consommation/le-black-friday-n-aura-pas-reussi-a-inverser-la-tendance-les-revenus-des-commerces-ont-baisse-de-1-7-en-novembre-par-rapport-a-l-an-dernier_AD-202612040596.html"
+      }
+     ]
+    },
+    {
+     "text": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud"
+      }
+     ]
+    },
+    {
+     "text": "US Stocks Extend Tech-Driven Slide as Payrolls Estimates Miss (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
       }
      ]
     },
@@ -153,51 +198,6 @@
        "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
       }
      ]
-    },
-    {
-     "text": "Tesla’s annual meeting covers everything under the sun — except what investors care about most (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
-      }
-     ]
-    },
-    {
-     "text": "L'intégrale de Tech & Co, la quotidienne, du jeudi 3 décembre",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/l-integrale-de-tech-co-la-quotidienne-du-jeudi-3-decembre_EN-202612030894.html"
-      }
-     ]
-    },
-    {
-     "text": "Rick Schneider, CEO et cofondateur d'Helical – 03/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/rick-schneider-ceo-et-cofondateur-d-helical-03-12_EN-202612030862.html"
-      }
-     ]
-    },
-    {
-     "text": "Presse : en Belgique, la fusion IPM-Rossel fragilise le quotidien « L’Avenir »",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/03/presse-en-belgique-la-fusion-ipm-rossel-fragilise-le-quotidien-l-avenir_6817922_3234.html"
-      }
-     ]
     }
    ]
   },
@@ -205,74 +205,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Wall Street set to open lower after new AI fears spook investors (en anglais)",
+     "text": "Les seuils techniques incontournables sur les marchés et les valeurs – 04/12",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-04-12_EN-202612040675.html"
       }
      ]
     },
     {
-     "text": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62 (en anglais)",
+     "text": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself"
       }
      ]
     },
     {
-     "text": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown (en anglais)",
+     "text": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this? (en anglais)",
      "sources": [
       {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat (en anglais)",
+     "text": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily. (en anglais)",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Gold Fields goes against the commodity M&A rule book (en anglais)",
+     "text": "‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money? (en anglais)",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Investir dans les résidences étudiantes, seniors ou les Ehpad, un placement risqué et qui peut s’avérer peu rentable",
+     "text": "Tech stocks : OpenAI sous ses objectifs – 04/12",
      "sources": [
       {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/04/investir-dans-les-residences-etudiantes-seniors-ou-les-ehpad-un-placement-risque-et-qui-peut-s-averer-peu-rentable_6818180_1657007.html"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/tech-stocks-open-ai-sous-ses-objectifs-04-12_EN-202612040639.html"
       }
      ]
     },
     {
-     "text": "Copper Falls as Wider Market Selloff Ends Bright Start to Month (en anglais)",
+     "text": "Culture ETF : \"Flux ETF, les arbitrages clés avant 2027\", par Julie Cohen-Heurton – 04/12",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/culture-etf-flux-etf-les-arbitrages-cles-avant-2027-par-julie-cohen-heurton-04-12_EN-202612040636.html"
       }
      ]
     },
     {
-     "text": "China’s National Team Bought Record ETFs in November, Says BI (en anglais)",
+     "text": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable. (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
       }
      ]
     }
