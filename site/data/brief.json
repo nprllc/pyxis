@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "generated_at": "2026-12-02T11:46:03+01:00",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T07:51:34+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,74 +10,74 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Elle a quitté l'Opep il y a tout juste 10 ans: ancienne puissance pétrolière, l'Indonésie est étranglée par la flambée des cours du brut, sa monnaie s'effondre",
+     "text": "Donald Trump assure que le patron de la Fed aurait évoqué des \"chiffres de l'emploi comme on n'en a jamais vu\": à une semaine d’une décision très attendue sur les taux d’intérêt, le président américain affirme avoir reçu",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/elle-a-quitte-l-opep-il-y-a-tout-juste-10-ans-ancienne-puissance-petroliere-l-indonesie-est-etranglee-par-la-flambee-des-cours-du-brut-sa-monnaie-s-effondre_AD-202612020369.html"
+       "url": "https://www.bfmtv.com/economie/international/donald-trump-assure-que-le-patron-de-la-fed-aurait-evoque-des-chiffres-de-l-emploi-comme-on-n-en-a-jamais-vu-a-une-semaine-d-une-decision-tres-attendue-sur-les-taux-d-interet-le-president-americain-affirme-avoir-recu-un-appel-de-kevin-warsh_AD-202612040170.html"
       }
      ]
     },
     {
-     "text": "ECB publishes new digital euro progress report (en anglais)",
-     "sources": [
-      {
-       "name": "BCE",
-       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
-      }
-     ]
-    },
-    {
-     "text": "Christine Lagarde: Why financial literacy matters for Europe’s future (en anglais)",
-     "sources": [
-      {
-       "name": "BCE",
-       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
-      }
-     ]
-    },
-    {
-     "text": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates (en anglais)",
+     "text": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise (en anglais)",
      "sources": [
       {
        "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+       "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
       }
      ]
     },
     {
-     "text": "How tight are US financial conditions, actually? (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Gold Edges Higher as Traders Weigh Fed Rate Path, Stock Market (en anglais)",
+     "text": "Indian Bonds Drop as RBI Surprises With 50-Basis-Point Rate Hike (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike"
       }
      ]
     },
     {
-     "text": "Will Kevin Warsh ruin Christmas? (en anglais)",
+     "text": "Gold has taken a turn for the weird (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "PBOC Boosts Year-End Liquidity Support to Spur Growth, Ease Risk (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk"
+      }
+     ]
+    },
+    {
+     "text": "Inflation Dip Gives Philippine Central Bank Room to Slow Hikes (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat"
+      }
+     ]
+    },
+    {
+     "text": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path"
       }
      ]
     }
@@ -87,47 +87,38 @@
    "title": "Économie",
    "points": [
     {
-     "text": "Présidentielle 2027 : des candidats sans vision pour le tourisme, secteur-clé de l’économie française",
+     "text": "31 milliards de dollars pourraient être remboursés: deux entreprises américaines saisissent la justice pour que les importateurs récupèrent des droits de douane imposés par Donald Trump",
      "sources": [
       {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/02/presidentielle-2027-des-candidats-sans-vision-pour-le-tourisme-secteur-cle-de-l-economie-francaise_6817510_3234.html"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/international/31-milliards-de-dollars-pourraient-etre-rembourses-deux-entreprises-americaines-saisissent-la-justice-pour-que-les-importateurs-recuperent-des-droits-de-douane-imposes-par-donald-trump_AD-202612040131.html"
       }
      ]
     },
     {
-     "text": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "« On nous a dit qu’il fallait doubler les postes d’insertion, et maintenant, qu’il faut tout stopper » : les structures d’insertion vers l’emploi déstabilisées par les baisses de financement de l’Etat",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/02/on-nous-a-dit-qu-il-fallait-doubler-les-postes-d-insertion-et-maintenant-qu-il-faut-tout-stopper-les-structures-d-insertion-vers-l-emploi-destabilisees-par-les-baisses-de-financement-de-l-etat_6817492_6768900.html"
-      }
-     ]
-    },
-    {
-     "text": "The equity bears have it wrong — a collapse is not on the cards (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/9bca0c8c-2f1f-4f63-9473-44d0ed1256a5"
-      }
-     ]
-    },
-    {
-     "text": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says (en anglais)",
+     "text": "The big November jobs report will be released Friday. Here's what to expect (en anglais)",
      "sources": [
       {
        "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
+       "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+      }
+     ]
+    },
+    {
+     "text": "Regulator wants to rein in prediction markets' incentive programs, marketing practices (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"
+      }
+     ]
+    },
+    {
+     "text": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
       }
      ]
     }
@@ -137,29 +128,74 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "En portefeuille : Inditex et Cie des Alpes - 02/12",
+     "text": "EU Revamps Merger Guidelines to Allow More Big Deals to Rival US, China (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china"
+      }
+     ]
+    },
+    {
+     "text": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry"
+      }
+     ]
+    },
+    {
+     "text": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+      }
+     ]
+    },
+    {
+     "text": "Tesla’s annual meeting covers everything under the sun — except what investors care about most (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
+      }
+     ]
+    },
+    {
+     "text": "L'intégrale de Tech & Co, la quotidienne, du jeudi 3 décembre",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-market/en-portefeuille-inditex-et-cie-des-alpes-02-12_EN-202612020359.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/l-integrale-de-tech-co-la-quotidienne-du-jeudi-3-decembre_EN-202612030894.html"
       }
      ]
     },
     {
-     "text": "TotalEnergies se renforce dans les énergies renouvelables en Allemagne en achetant la firme solaire Enerparc",
+     "text": "Rick Schneider, CEO et cofondateur d'Helical – 03/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/rick-schneider-ceo-et-cofondateur-d-helical-03-12_EN-202612030862.html"
+      }
+     ]
+    },
+    {
+     "text": "Presse : en Belgique, la fusion IPM-Rossel fragilise le quotidien « L’Avenir »",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/02/totalenergies-se-renforce-dans-les-energies-renouvelables-en-allemagne-en-achetant-la-firme-solaire-enerparc_6817507_3234.html"
-      }
-     ]
-    },
-    {
-     "text": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1"
+       "url": "https://www.lemonde.fr/economie/article/2026/12/03/presse-en-belgique-la-fusion-ipm-rossel-fragilise-le-quotidien-l-avenir_6817922_3234.html"
       }
      ]
     }
@@ -169,74 +205,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Le placement à suivre : Nicolas Domont - IA et marchés, comprendre la chaîne de valeur - 02/12",
+     "text": "Wall Street set to open lower after new AI fears spook investors (en anglais)",
      "sources": [
       {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-placement-a-suivre-nicolas-domont-ia-et-marches-comprendre-la-chaine-de-valeur-02-12_EN-202612020424.html"
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "text": "La raffinerie nigériane de Dangote entre en Bourse, les actionnaires reçoivent 1,5 milliard de dollars de dividendes dès le premier jour",
+     "text": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62 (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua"
+      }
+     ]
+    },
+    {
+     "text": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
+      }
+     ]
+    },
+    {
+     "text": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Gold Fields goes against the commodity M&A rule book (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Investir dans les résidences étudiantes, seniors ou les Ehpad, un placement risqué et qui peut s’avérer peu rentable",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/02/la-raffinerie-nigeriane-de-dangote-entre-en-bourse-les-actionnaires-recoivent-1-5-milliard-de-dollars-de-dividendes-des-le-premier-jour_6817530_3234.html"
+       "url": "https://www.lemonde.fr/argent/article/2026/12/04/investir-dans-les-residences-etudiantes-seniors-ou-les-ehpad-un-placement-risque-et-qui-peut-s-averer-peu-rentable_6818180_1657007.html"
       }
      ]
     },
     {
-     "text": "South Africa Business Mood Slips to More Than Two-Year Low (en anglais)",
+     "text": "Copper Falls as Wider Market Selloff Ends Bright Start to Month (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-02/south-africa-business-mood-slips-to-more-than-two-year-low"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month"
       }
      ]
     },
     {
-     "text": "Dangote Refinery Falls After Africa’s Biggest Trading Debut (en anglais)",
+     "text": "China’s National Team Bought Record ETFs in November, Says BI (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut"
-      }
-     ]
-    },
-    {
-     "text": "La boîte à outils : Christian Fontaine - Bien choisir son contrat d'assurance-vie - 02/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/la-boite-a-outils-christian-fontaine-bien-choisir-son-contrat-d-assurance-vie-02-12_EN-202612020412.html"
-      }
-     ]
-    },
-    {
-     "text": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise? (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Les Experts de l'immo : Fin d'année, est-ce une bonne période pour emprunter ? - 02/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts-de-l-immo/les-experts-de-l-immo-fin-d-annee-est-ce-une-bonne-periode-pour-emprunter-02-12_EN-202612020403.html"
-      }
-     ]
-    },
-    {
-     "text": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi"
       }
      ]
     }
