@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T21:29:36+01:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T00:29:06+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,74 +10,74 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Milei Floats Sovereign Bond Buyback After Argentina Debt Rout (en anglais)",
+     "text": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
       }
      ]
     },
     {
-     "text": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut"
-      }
-     ]
-    },
-    {
-     "text": "4 reasons inflation may have peaked (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027 (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027"
-      }
-     ]
-    },
-    {
-     "text": "Fidelity’s Riddell Turns Bullish on Bonds Amid Risks to Growth (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/fidelity-s-riddell-turns-bullish-on-bonds-amid-risks-to-growth"
-      }
-     ]
-    },
-    {
-     "text": "Peterson: Why this could be the last boring Fed meeting (en anglais)",
+     "text": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors (en anglais)",
      "sources": [
       {
        "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+       "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
       }
      ]
     },
     {
-     "text": "Fed survey: After a December hike, inflation worries point to another one by spring (en anglais)",
+     "text": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead (en anglais)",
      "sources": [
       {
-       "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+      }
+     ]
+    },
+    {
+     "text": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+      }
+     ]
+    },
+    {
+     "text": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "World-Beating Aussie Bonds to Extend Rally in 2027, Funds Say (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/world-beating-aussie-bonds-to-extend-rally-in-2027-funds-say"
       }
      ]
     }
@@ -87,29 +87,47 @@
    "title": "Économie",
    "points": [
     {
-     "text": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy (en anglais)",
+     "text": "The closely watched CPI inflation report will be released Thursday. Here's what to expect (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-in-grip-of-stagflation-like-forces-testing-rba-policy"
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
       }
      ]
     },
     {
-     "text": "The right — and wrong — reasons to buy value stocks in 2027 (en anglais)",
+     "text": "Budget 2027: le Sénat adopte le texte avec un déficit à 5,1% du PIB, avant un probable 49.3",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/budget-2027-le-senat-adopte-le-texte-avec-un-deficit-a-5-1-du-pib-avant-un-probable-49-3_AD-202612090804.html"
       }
      ]
     },
     {
-     "text": "Investment-grade inflation (en anglais)",
+     "text": "Elle atteindra 121,7% du PIB en 2027: la moitié de la hausse de la dette française est liée aux choix politiques et fiscaux faits depuis 2017",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/elle-atteindra-121-7-du-pib-en-2027-la-moitie-de-la-hausse-de-la-dette-liee-aux-choix-politiques-depuis-2017-selon-des-economistes_AD-202612090763.html"
+      }
+     ]
+    },
+    {
+     "text": "Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html"
+      }
+     ]
+    },
+    {
+     "text": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1"
       }
      ]
     }
@@ -119,47 +137,65 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "D'une plateforme pétrolière au Congo à un rachat à 18 milliards d'euros dans l'électricité britannique: Catherine MacGregor, la patronne qui transforme Engie, est la manager de l'année aux BFM Awards 2026",
+     "text": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html"
+      }
+     ]
+    },
+    {
+     "text": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Lucas Masson, cofondateur et CEO de Konvu – 09/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/d-une-plateforme-petroliere-au-congo-a-un-rachat-a-18-milliards-d-euros-dans-l-electricite-britannique-catherine-mac-gregor-la-patronne-qui-transforme-engie-est-la-manager-de-l-annee-aux-bfm-awards-2026_AN-202612080859.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/lucas-masson-cofondateur-et-ceo-de-konvu-09-12_EN-202612090875.html"
       }
      ]
     },
     {
-     "text": "Mamdani’s NYC Tax Plan Pushes Muni Yields to 11% for City’s Rich (en anglais)",
+     "text": "Accor nomme trois nouveaux directeurs généraux adjoints, sur fond de contestation de son PDG Sébastien Bazin",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/entreprises/accor-nomme-trois-nouveaux-directeurs-generaux-adjoints-sur-fond-de-contestation-de-son-pdg-sebastien-bazin_AD-202612090846.html"
+      }
+     ]
+    },
+    {
+     "text": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Cyber Attack Risks Keep Me Up at Night, Aware Super CEO Says (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/cyber-security-risks-keep-me-up-at-night-aware-super-ceo-says"
       }
      ]
     },
     {
-     "text": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Gold, the anti-robot trade? (en anglais)",
+     "text": "Market Huangst (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’ (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1"
       }
      ]
     }
@@ -169,74 +205,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "US Invites Oil Traders to Discuss Boosting Mideast Energy Flows (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows"
-      }
-     ]
-    },
-    {
-     "text": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company. (en anglais)",
+     "text": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’ (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "AI Turned Markets Into a Giant Momentum Blob (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/ai-turned-markets-into-a-giant-momentum-blob"
-      }
-     ]
-    },
-    {
-     "text": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy (en anglais)",
+     "text": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "US regulators keep Citi under consent orders in blow to turnaround effort (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Aquarian Founder Faces Reckoning From Failed Brighthouse Bid (en anglais)",
+     "text": "Latest Oil Market News and Analysis for Dec. 10 (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/aquarian-founder-faces-reckoning-from-failed-brighthouse-bid"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10"
       }
      ]
     },
     {
-     "text": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager. (en anglais)",
+     "text": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears"
+      }
+     ]
+    },
+    {
+     "text": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "US Cuts 2027 Gasoline Price Forecast as Oil Supply Concerns Ease (en anglais)",
+     "text": "Microsoft’s stock just had its worst day since June. Here’s why. (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’ (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Your boss is buying lunch. Is it rude to order a $54 lobster salad? (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories"
       }
      ]
     }
