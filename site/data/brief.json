@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T02:33:34+01:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:14:24+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,74 +10,74 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws (en anglais)",
+     "text": "US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws"
+       "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/us-india-trade-pact-signed-as-inflation-keeps-rbi-under-pressure"
       }
      ]
     },
     {
-     "text": "Le chiffre de la semaine : +0,25 % – 11/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/c-est-votre-argent/le-chiffre-de-la-semaine-0-25-11-12_EN-202612110849.html"
-      }
-     ]
-    },
-    {
-     "text": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-      }
-     ]
-    },
-    {
-     "text": "Dude, where’s my Santa rally? (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Adventures in central bank bond buying (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/c81fc290-73fb-4b20-8d41-1a7c19c4710e"
-      }
-     ]
-    },
-    {
-     "text": "Latin American Currencies, South African Rand Lead EMFX Rebound (en anglais)",
+     "text": "Copper Falls to One-Year Low on AI Spending Doubts, Fed Hikes (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes"
       }
      ]
     },
     {
-     "text": "Stocks slide and dollar surges after Fed signals further rate rises (en anglais)",
+     "text": "Philippine Tycoon’s Vista Land Faces Make-or-Break Debt Deadline (en anglais)",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline"
+      }
+     ]
+    },
+    {
+     "text": "Indonesian Bond Yields at 8% Are Luring More Global Investors (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/indonesian-bond-yields-at-8-are-luring-more-global-investors"
+      }
+     ]
+    },
+    {
+     "text": "Gold Rises as Retreat in Oil has Traders Weighing Rate-Hike Bets (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes"
+      }
+     ]
+    },
+    {
+     "text": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997 (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings"
+      }
+     ]
+    },
+    {
+     "text": "Asian Stocks Drop to Three-Week Low, Bitcoin Falls: Markets Wrap (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates"
+      }
+     ]
+    },
+    {
+     "text": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html"
       }
      ]
     }
@@ -87,56 +87,38 @@
    "title": "Économie",
    "points": [
     {
-     "text": "Même à Wall Street les diplômés des meilleures écoles ne sont plus à l’abri de l’IA: Goldman Sachs envisage de réduire de 10% ses embauches de jeunes banquiers",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/emploi/fini-les-recrutements-et-les-stages-pour-les-jeunes-diplomes-goldman-sachs-pourrait-reduire-ses-embauches-face-aux-gains-de-productivite-permis-par-l-ia_AN-202612110807.html"
-      }
-     ]
-    },
-    {
-     "text": "L’insertion professionnelle après les études, enjeu déterminant pour lutter contre le chômage des jeunes",
+     "text": "Vinci Concessions menace d’augmenter fortement les tarifs des péages, sans possibilité d’y parvenir",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/11/l-insertion-professionnelle-apres-les-etudes-enjeu-determinant-pour-lutter-contre-le-chomage-des-jeunes_6820702_823448.html"
+       "url": "https://www.lemonde.fr/economie/article/2026/12/14/vinci-concessions-menace-d-augmenter-fortement-les-peages-sans-aucune-possibilite-d-y-parvenir_6821608_3234.html"
       }
      ]
     },
     {
-     "text": "Stop worrying about stock market wealth effects (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "IA : au Texas, le gestionnaire du réseau électrique met un coup de frein à 18 projets de centres de données",
+     "text": "En Turquie, la bataille du salaire minimum sur fond de colère sociale et de calculs électoraux",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html"
+       "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-turquie-la-bataille-du-salaire-minimum-sur-fond-de-colere-sociale-et-de-calculs-electoraux_6821555_3234.html"
       }
      ]
     },
     {
-     "text": "Rice prices surge as extreme weather hits global harvests (en anglais)",
+     "text": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/8d503533-b538-4b8b-80dd-292a5f6b0872?syn-25a6b1a6=1"
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/14/pres-de-quatre-salaries-sur-dix-ont-perdu-du-pouvoir-d-achat-depuis-2021_6821552_3234.html"
       }
      ]
     },
     {
-     "text": "The fundamental case for European equities (en anglais)",
+     "text": "« Tout à une livre » : l’impossible promesse de Poundland, au Royaume-Uni, rattrapé par l’inflation et la concurrence",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/0eca480f-918d-4ba4-bbf2-b80b2b6b0bab"
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/14/tout-a-une-livre-l-impossible-promesse-de-poundland-rattrape-par-l-inflation-et-la-concurrence_6821538_3234.html"
       }
      ]
     }
@@ -146,29 +128,56 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks (en anglais)",
+     "text": "India’s IPO Stocks Outshine Market, Fueling Optimism for 2027 (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-ipo-stocks-outshine-market-fueling-optimism-for-2027"
       }
      ]
     },
     {
-     "text": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner (en anglais)",
+     "text": "Why Oracle’s earnings beat could bring good news for the AI trade (en anglais)",
      "sources": [
       {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Hugo Mercier, cofondateur et CEO de Twin – 14/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/hugo-mercier-cofondateur-et-ceo-de-twin-14-12_EN-202612140929.html"
+      }
+     ]
+    },
+    {
+     "text": "Oracle’s shares jump after earnings beat and new cloud deals (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "L'intégrale de Tech & Co, la quotidienne, du lundi 14 décembre",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/l-integrale-de-tech-co-la-quotidienne-du-lundi-14-decembre_EN-202612140883.html"
+      }
+     ]
+    },
+    {
+     "text": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
       }
      ]
     }
@@ -178,74 +187,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On (en anglais)",
+     "text": "Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz"
       }
      ]
     },
     {
-     "text": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases (en anglais)",
+     "text": "Œuvre d’art repérée sur un salon mais achetée après : le client peut se rétracter",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/argent/article/2026/12/15/uvre-d-art-reperee-sur-un-salon-mais-achetee-apres-le-client-peut-se-retracter_6821773_1657007.html"
+      }
+     ]
+    },
+    {
+     "text": "Deutsche AM Sets Up Retail Private Markets Fund With Russell (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/deutsche-asset-management-retail-private-markets-fund-russell-germany-europe"
       }
      ]
     },
     {
-     "text": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout (en anglais)",
+     "text": "Australia’s Smaller DIY Pension Funds Are Making Just 1% a Year (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-smaller-diy-pension-funds-are-making-just-1-a-year"
       }
      ]
     },
     {
-     "text": "19 stocks that were up at least 5% as the S&P 500 sank this week (en anglais)",
+     "text": "China Coal Output Still Lagging Behind Last Year on Safety Push (en anglais)",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-coal-output-still-lagging-behind-last-year-on-safety-push"
       }
      ]
     },
     {
-     "text": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans (en anglais)",
+     "text": "China's economy shows continued weakness in November as key economic indicators disappoint (en anglais)",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
       }
      ]
     },
     {
-     "text": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began (en anglais)",
+     "text": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027 (en anglais)",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/won-s-gains-over-peers-taiwan-dollar-yen-seen-holding-into-2027"
+      }
+     ]
+    },
+    {
+     "text": "Chinese Drugmaker Haisco Is Said to Study Hong Kong Listing (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-drugmaker-haisco-is-said-to-study-hong-kong-listing"
       }
      ]
     }
