@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T04:45:26+01:00",
+ "generated_at": "2026-12-16T19:57:53+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,74 +10,74 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Copper Rebounds From One-Year Low on Risks to Chinese Imports (en anglais)",
+     "text": "Bond-market warnings about an economic slowdown are growing louder by the day (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Billionaire Villar’s Vista Land Pays Bond, Dodges Default (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/billionaire-villar-s-vista-land-pays-bond-dodges-major-default"
-      }
-     ]
-    },
-    {
-     "text": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets"
-      }
-     ]
-    },
-    {
-     "text": "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/south-korean-won-falls-1-as-investors-sell-tech-bank-stocks"
-      }
-     ]
-    },
-    {
-     "text": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation"
-      }
-     ]
-    },
-    {
-     "text": "New York Fed President Williams points to more rate hikes, cites AI's impact (en anglais)",
+     "text": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry (en anglais)",
      "sources": [
       {
        "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+       "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
       }
      ]
     },
     {
-     "text": "Australian central bank sells almost half its gold reserves (en anglais)",
+     "text": "Chile Taps Chicago Boy Fontaine for Central Bank Governor (en anglais)",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/chile-s-kast-taps-chicago-boy-fontaine-for-central-bank-governor"
       }
      ]
     },
     {
-     "text": "The factors driving ‘le spread’ ahead of French elections (en anglais)",
+     "text": "Pound sinks after inflation data casts doubt on extent of rate rises (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/fb4051ac-8f6f-4e57-bcc3-42f17c1594b7?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/raizen-launches-1-7-billion-local-bond-sale-in-debt-overhaul"
+      }
+     ]
+    },
+    {
+     "text": "Top Fed official warns of threat to financial stability from AI boom (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy (en anglais)",
+     "sources": [
+      {
+       "name": "Réserve fédérale (discours)",
+       "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+      }
+     ]
+    },
+    {
+     "text": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html"
       }
      ]
     }
@@ -103,24 +103,6 @@
        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
       }
      ]
-    },
-    {
-     "text": "Airbags Takata : tout ce que vous devez savoir sur l’indemnisation du « stop drive »",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/15/airbags-takata-tout-ce-que-vous-devez-savoir-sur-l-indemnisation-du-stop-drive_6821836_1657007.html"
-      }
-     ]
-    },
-    {
-     "text": "Au Brésil, l’agro-industrie étend son influence, au détriment de l’environnement",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-bresil-comment-l-agro-industrie-etend-son-influence-au-detriment-de-l-environnement_6821822_3234.html"
-      }
-     ]
     }
    ]
   },
@@ -128,38 +110,11 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "India’s $100 Million-Plus IPOs Shine as Nifty Struggles (en anglais)",
+     "text": "Soldier’s $400,000 Maduro Bet Profit Dwarfed Others’, US Says (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/india-s-100-million-plus-ipos-shine-as-nifty-struggles"
-      }
-     ]
-    },
-    {
-     "text": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "L'Europe autorise enfin la conduite autonome de Tesla – 15/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/l-europe-autorise-enfin-la-conduite-autonome-de-tesla-15-12_EN-202612150783.html"
-      }
-     ]
-    },
-    {
-     "text": "La perfection de l’imperfection : l’IA peut-elle créer de l’art ? (Ft Marion Carré, Cofondatrice & Présidente Ask Mona)",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/podcasts/2050-investors/la-perfection-de-l-imperfection-l-ia-peut-elle-creer-de-l-art-ft-marion-carre-cofondatrice-presidente-ask-mona_EN-202612150744.html"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/soldier-s-400-000-maduro-bet-profit-dwarfed-others-us-says"
       }
      ]
     },
@@ -171,15 +126,6 @@
        "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1"
       }
      ]
-    },
-    {
-     "text": "UK ‘regulating a world which doesn’t exist any more’ after blocking £2bn merger (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/0425a13e-1361-4278-a3fd-98d20500cc38?syn-25a6b1a6=1"
-      }
-     ]
     }
    ]
   },
@@ -187,74 +133,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default (en anglais)",
+     "text": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/sri-lanka-loses-lawsuit-bondholder-filed-over-2022-debt-default"
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
       }
      ]
     },
     {
-     "text": "La loi sur le logement revient à l’Assemblée nationale après un premier échec parlementaire",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-loi-sur-le-logement-revient-a-l-assemblee-nationale-apres-un-premier-echec-parlementaire_6822061_3224.html"
-      }
-     ]
-    },
-    {
-     "text": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/solar-group-gcl-shares-tumble-on-probe-by-chinese-regulator"
-      }
-     ]
-    },
-    {
-     "text": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do? (en anglais)",
+     "text": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity. (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success? (en anglais)",
+     "text": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard. (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-coal-hits-three-year-high-as-china-cold-snap-boosts-demand"
-      }
-     ]
-    },
-    {
-     "text": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will (en anglais)",
+     "text": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets. (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "China Telecom-Backed DITO Misses Debt Interest Payment (en anglais)",
+     "text": "Ardian Said to Get Bids for 49.9% Stake in French Oil Pipeline (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-telecom-backed-dito-misses-debt-interest-payment"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/ardian-said-to-get-bids-for-49-9-stake-in-french-oil-pipeline"
+      }
+     ]
+    },
+    {
+     "text": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Oro argentino enviado a Londres se vuelve un lastre para Milei (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/oro-argentino-enviado-a-londres-se-vuelve-un-lastre-para-milei-mxqf94ua"
       }
      ]
     }
