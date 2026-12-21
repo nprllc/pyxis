@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T16:03:29+01:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T18:56:56+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -9,6 +9,60 @@
   {
    "title": "Banques centrales et taux",
    "points": [
+    {
+     "text": "Argentina taps China facility to ease debt repayment concerns (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "Pourquoi les industriels du tabac se réjouissent que la Suède soit devenue \"le premier pays sans tabac\" (mais pas sans nicotine)",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/entreprises/industries/pourquoi-les-industriels-du-tabac-se-rejouissent-que-la-suede-soit-devenue-le-premier-pays-sans-tabac-mais-pas-sans-nicotine_AV-202612210549.html"
+      }
+     ]
+    },
+    {
+     "text": "Les incidents informatiques dans les banques ont doublé en 2026: la BCE conseille de garder de l'argent liquide chez soi face à la hausse des cyberattaques",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/entreprises/assurance-banque/les-incidents-informatiques-dans-les-banques-ont-double-en-2026-la-bce-conseille-de-garder-de-l-argent-liquide-chez-soi-face-a-la-hausse-des-cyberattaques_AD-202612210504.html"
+      }
+     ]
+    },
+    {
+     "text": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers (en anglais)",
+     "sources": [
+      {
+       "name": "BCE",
+       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+      }
+     ]
+    },
+    {
+     "text": "Philip R. Lane: The December 2026 monetary policy decision (en anglais)",
+     "sources": [
+      {
+       "name": "BCE",
+       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+      }
+     ]
+    },
+    {
+     "text": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data"
+      }
+     ]
+    },
     {
      "text": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates (en anglais)",
      "sources": [
@@ -19,65 +73,11 @@
      ]
     },
     {
-     "text": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big (en anglais)",
+     "text": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big"
-      }
-     ]
-    },
-    {
-     "text": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) (en anglais)",
-     "sources": [
-      {
-       "name": "BCE",
-       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-      }
-     ]
-    },
-    {
-     "text": "Fed’s Williams Says Rates Likely Have to Move Higher (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher"
-      }
-     ]
-    },
-    {
-     "text": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target"
-      }
-     ]
-    },
-    {
-     "text": "La BCE prévoit une inflation de 3,1% cette année et en 2027 et de 2,3% en 2028: certains gouverneurs estiment que ces projections sont exagérées et doutent notamment des chiffres allemands",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/la-bce-prevoit-une-inflation-de-3-1-cette-annee-et-en-2027-et-de-2-3-en-2028-certains-gouverneurs-estiment-que-ces-projections-sont-exagerees-et-doutent-notamment-des-chiffres-allemands_AV-202612180428.html"
-      }
-     ]
-    },
-    {
-     "text": "Les Experts : Christine Lagarde voit de l'inflation partout ! - 18/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/les-experts-christine-lagarde-voit-de-l-inflation-partout-18-12_EN-202612180373.html"
-      }
-     ]
-    },
-    {
-     "text": "Bank of Japan raises rates amid inflation pressure and yen weakness (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b"
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
       }
      ]
     }
@@ -87,20 +87,38 @@
    "title": "Économie",
    "points": [
     {
-     "text": "105 jours de production perdus en trois mois rien qu'en France: Stellantis va multiplier les arrêts de production dans plus de 40% de ses usines dans le monde",
+     "text": "Les constructeurs automobiles vont éviter une \"facture de 1,8 milliard d'euros\": l'UE et le Royaume-Uni s'entendent pour encore reporter les droits de douane post-Brexit sur les voitures électriques",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/industries/105-jours-de-production-perdus-en-trois-mois-rien-qu-en-france-stellantis-va-multiplier-les-arrets-de-production-dans-plus-de-40-de-ses-usines-dans-le-monde_AV-202612180555.html"
+       "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/les-constructeurs-automobiles-vont-eviter-une-facture-de-1-8-milliard-d-euros-l-ue-et-le-royaume-uni-s-entendent-pour-encore-reporter-les-droits-de-douane-post-brexit-sur-les-voitures-electriques_AD-202612210535.html"
       }
      ]
     },
     {
-     "text": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth (en anglais)",
+     "text": "L'agence Fitch salue l'adoption du budget 2027 qui éloigne \"l'incertitude politique\" mais trouve que la France ne baisse pas assez ses dépenses et a trop recours à la fiscalité",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/l-agence-fitch-salue-l-adoption-du-budget-2027-qui-eloigne-l-incertitude-politique-mais-trouve-que-la-france-ne-baisse-pas-assez-ses-depenses-et-a-trop-recours-a-la-fiscalite_AD-202612210519.html"
+      }
+     ]
+    },
+    {
+     "text": "\"On s'attendait à un coup de rabot, on a pris un coup de massue\": des syndicats déplorent les 900 suppressions de postes attendues chez France Travail en 2027 alors que le chômage augmente",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/emploi/on-s-attendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-des-syndicats-deplorent-les-900-suppressions-de-postes-attendues-chez-france-travail-en-2027-alors-que-le-chomage-augmente_AD-202612210516.html"
+      }
+     ]
+    },
+    {
+     "text": "L'éco du monde : Le bilan éco. de l'année dans le monde – 21/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-le-bilan-eco-de-l-annee-dans-le-monde-21-12_EN-202612210491.html"
       }
      ]
     },
@@ -112,42 +130,6 @@
        "url": "https://www.ft.com/content/1861fc7f-8cfc-46c8-be58-108774c687ca"
       }
      ]
-    },
-    {
-     "text": "Elle ne prévoyait que 0,5% de croissance il y a six mois, elle en attend désormais le double: la Bundesbank croit au réveil de l'économie allemande",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/elle-ne-prevoyait-que-0-5-de-croissance-il-y-a-six-mois-elle-en-attend-desormais-le-double-la-bundesbank-croit-au-reveil-de-l-economie-allemande_AV-202612180402.html"
-      }
-     ]
-    },
-    {
-     "text": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html"
-      }
-     ]
-    },
-    {
-     "text": "Momentum vs volatility vs fundamentals (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Etats-Unis : les importations de voitures chinoises officiellement interdites",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
-      }
-     ]
     }
    ]
   },
@@ -155,56 +137,56 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "Micron’s days of blowout earnings forecasts may be in the past (en anglais)",
+     "text": "Ghana Fidelity Bank Lists on Bourse in Ghana’s Largest Bank IPO (en anglais)",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo"
       }
      ]
     },
     {
-     "text": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest (en anglais)",
+     "text": "Coinbase CEO says most crypto tokens are ‘noise and speculation’ (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Des salades Florette aux cordons-bleus Père Dodu en passant par les cidres Loïc Raison: un géant français de l'alimentation à 13 milliards d'euros de chiffre d'affaires va voir le jour",
+     "text": "Capital One to buy Cars.com for about $993 million (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+      }
+     ]
+    },
+    {
+     "text": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Vinci abaisse ses prévisions, invoquant la hausse de la fiscalité en France – 21/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/des-salades-florette-aux-cordons-bleus-pere-dodu-en-passant-par-les-cidres-loic-raison-un-geant-francais-de-l-alimentation-a-13-milliards-d-euros-de-chiffre-d-affaires-va-voir-le-jour_AV-202612180500.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/vinci-abaisse-ses-previsions-invoquant-la-hausse-de-la-fiscalite-en-france-21-12_EN-202612210486.html"
       }
      ]
     },
     {
-     "text": "Chinese IPO applications plummet 94% in second half (en anglais)",
+     "text": "Tidings from ‘A Christmas Carol’ for the IPO market (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "La grève sur la ligne L de la SNCF reconduite jusqu’au lundi 21 décembre",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html"
-      }
-     ]
-    },
-    {
-     "text": "La Société générale prévoit de supprimer 229 postes en France d’ici à la fin de 2028",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-societe-generale-prevoit-de-supprimer-700-postes-en-informatique-dont-229-en-france-alertent-les-syndicats-du-groupe_6822579_3234.html"
+       "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b"
       }
      ]
     }
@@ -214,74 +196,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "US Consumer Sentiment Climbs to 10-Month High, Exceeds Forecasts (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts"
-      }
-     ]
-    },
-    {
-     "text": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel? (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "If I retire right before Christmas at age 75, do I have to take my RMD immediately? (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Pacific Northwest Storm to Dump Three Feet of Snow on Cascades (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/pacific-northwest-storm-to-dump-three-feet-of-snow-on-cascades"
-      }
-     ]
-    },
-    {
-     "text": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks"
-      }
-     ]
-    },
-    {
-     "text": "BFM Crypto, le Club : Le Bitcoin en difficulté face aux inquiétudes cyber – 18/12",
+     "text": "Les seuils techniques incontournables sur les marchés et les valeurs – 21/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-crypto-le-club/bfm-crypto-le-club-le-bitcoin-en-difficulte-face-aux-inquietudes-cyber-18-12_EN-202612180551.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-21-12_EN-202612210588.html"
       }
      ]
     },
     {
-     "text": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus (en anglais)",
+     "text": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Times Square Ball Drop Showcases $550 Million Redo for NYC Icon (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-21/times-square-ball-drop-showcases-550-million-redo-for-nyc-icon"
       }
      ]
     },
     {
-     "text": "US tech stocks slip after one-day surge (en anglais)",
+     "text": "European gas prices tumble as mild weather eases fears of supply crunch (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "New Jersey Joins Trump’s Controversial School Choice Program (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-21/new-jersey-joins-trump-s-controversial-school-choice-program"
       }
      ]
     }
