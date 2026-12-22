@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21T18:56:56+01:00",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T16:54:42+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,29 +10,56 @@
    "title": "Banques centrales et taux",
    "points": [
     {
+     "text": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/mozambique-says-imf-deal-held-up-by-civil-servant-reforms"
+      }
+     ]
+    },
+    {
+     "text": "More Software Firms Agree to Higher Funding Costs to Extend Debt (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/more-software-firms-agree-to-higher-funding-costs-to-extend-debt"
+      }
+     ]
+    },
+    {
+     "text": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+      }
+     ]
+    },
+    {
+     "text": "Euro set for biggest yearly drop in more than a decade (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "China's record-low bond yields are stoking worries of a Japan-style stagnation (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+      }
+     ]
+    },
+    {
      "text": "Argentina taps China facility to ease debt repayment concerns (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
        "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Pourquoi les industriels du tabac se réjouissent que la Suède soit devenue \"le premier pays sans tabac\" (mais pas sans nicotine)",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/industries/pourquoi-les-industriels-du-tabac-se-rejouissent-que-la-suede-soit-devenue-le-premier-pays-sans-tabac-mais-pas-sans-nicotine_AV-202612210549.html"
-      }
-     ]
-    },
-    {
-     "text": "Les incidents informatiques dans les banques ont doublé en 2026: la BCE conseille de garder de l'argent liquide chez soi face à la hausse des cyberattaques",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/assurance-banque/les-incidents-informatiques-dans-les-banques-ont-double-en-2026-la-bce-conseille-de-garder-de-l-argent-liquide-chez-soi-face-a-la-hausse-des-cyberattaques_AD-202612210504.html"
       }
      ]
     },
@@ -44,42 +71,6 @@
        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
       }
      ]
-    },
-    {
-     "text": "Philip R. Lane: The December 2026 monetary policy decision (en anglais)",
-     "sources": [
-      {
-       "name": "BCE",
-       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
-      }
-     ]
-    },
-    {
-     "text": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data"
-      }
-     ]
-    },
-    {
-     "text": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-      }
-     ]
-    },
-    {
-     "text": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
-      }
-     ]
     }
    ]
   },
@@ -87,47 +78,11 @@
    "title": "Économie",
    "points": [
     {
-     "text": "Les constructeurs automobiles vont éviter une \"facture de 1,8 milliard d'euros\": l'UE et le Royaume-Uni s'entendent pour encore reporter les droits de douane post-Brexit sur les voitures électriques",
+     "text": "L'éco du monde : Italie, les prix à la production s'envolent de 15 % sur un an – 22/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/les-constructeurs-automobiles-vont-eviter-une-facture-de-1-8-milliard-d-euros-l-ue-et-le-royaume-uni-s-entendent-pour-encore-reporter-les-droits-de-douane-post-brexit-sur-les-voitures-electriques_AD-202612210535.html"
-      }
-     ]
-    },
-    {
-     "text": "L'agence Fitch salue l'adoption du budget 2027 qui éloigne \"l'incertitude politique\" mais trouve que la France ne baisse pas assez ses dépenses et a trop recours à la fiscalité",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/l-agence-fitch-salue-l-adoption-du-budget-2027-qui-eloigne-l-incertitude-politique-mais-trouve-que-la-france-ne-baisse-pas-assez-ses-depenses-et-a-trop-recours-a-la-fiscalite_AD-202612210519.html"
-      }
-     ]
-    },
-    {
-     "text": "\"On s'attendait à un coup de rabot, on a pris un coup de massue\": des syndicats déplorent les 900 suppressions de postes attendues chez France Travail en 2027 alors que le chômage augmente",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/emploi/on-s-attendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-des-syndicats-deplorent-les-900-suppressions-de-postes-attendues-chez-france-travail-en-2027-alors-que-le-chomage-augmente_AD-202612210516.html"
-      }
-     ]
-    },
-    {
-     "text": "L'éco du monde : Le bilan éco. de l'année dans le monde – 21/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-le-bilan-eco-de-l-annee-dans-le-monde-21-12_EN-202612210491.html"
-      }
-     ]
-    },
-    {
-     "text": "When it comes to stocks, ‘growth’ and ‘value’ are just labels (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/1861fc7f-8cfc-46c8-be58-108774c687ca"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-italie-les-prix-a-la-production-s-envolent-de-15-sur-un-an-22-12_EN-202612220482.html"
       }
      ]
     }
@@ -137,20 +92,29 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "Ghana Fidelity Bank Lists on Bourse in Ghana’s Largest Bank IPO (en anglais)",
+     "text": "IA : SAP se renforce en rachetant une licorne française – 22/12",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/ia-sap-se-renforce-en-rachetant-une-licorne-francaise-22-12_EN-202612220468.html"
       }
      ]
     },
     {
-     "text": "Coinbase CEO says most crypto tokens are ‘noise and speculation’ (en anglais)",
+     "text": "\"Récupérer un petit peu du chiffre d'affaires perdu\": les commerçants divisés sur la prolongation des soldes",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/consommation/recuperer-un-petit-peu-du-chiffre-d-affaires-perdu-les-commercants-divises-sur-la-prolongation-des-soldes_AD-202612220467.html"
+      }
+     ]
+    },
+    {
+     "text": "Italian agribusiness group explores London IPO of international division (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1"
       }
      ]
     },
@@ -162,33 +126,6 @@
        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
       }
      ]
-    },
-    {
-     "text": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Vinci abaisse ses prévisions, invoquant la hausse de la fiscalité en France – 21/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/vinci-abaisse-ses-previsions-invoquant-la-hausse-de-la-fiscalite-en-france-21-12_EN-202612210486.html"
-      }
-     ]
-    },
-    {
-     "text": "Tidings from ‘A Christmas Carol’ for the IPO market (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b"
-      }
-     ]
     }
    ]
   },
@@ -196,74 +133,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Les seuils techniques incontournables sur les marchés et les valeurs – 21/12",
+     "text": "Les seuils techniques incontournables sur les marchés et les valeurs – 22/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-21-12_EN-202612210588.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-22-12_EN-202612220492.html"
       }
      ]
     },
     {
-     "text": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. (en anglais)",
+     "text": "Thème d'avenir : \"Cyberattaques : pour faire plaisir à vos proches à Noël, offrez-leur un antivirus...\" – 22/12",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/theme-d-avenir-cyberattaques-pour-faire-plaisir-a-vos-proches-a-noel-offrez-leur-un-antivirus-22-12_EN-202612220478.html"
       }
      ]
     },
     {
-     "text": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Times Square Ball Drop Showcases $550 Million Redo for NYC Icon (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-21/times-square-ball-drop-showcases-550-million-redo-for-nyc-icon"
-      }
-     ]
-    },
-    {
-     "text": "European gas prices tumble as mild weather eases fears of supply crunch (en anglais)",
+     "text": "Chip stocks fall on US export curbs (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "text": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor (en anglais)",
+     "text": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do? (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? (en anglais)",
+     "text": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one. (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "New Jersey Joins Trump’s Controversial School Choice Program (en anglais)",
+     "text": "Christmas tree indicator points to cautious consumer spending (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
+      }
+     ]
+    },
+    {
+     "text": "Valeur ajoutée : Ils apprécient Groupe SFPI – 22/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/valeur-ajoutee-ils-apprecient-groupe-sfpi-22-12_EN-202612220469.html"
+      }
+     ]
+    },
+    {
+     "text": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007 (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-21/new-jersey-joins-trump-s-controversial-school-choice-program"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007"
       }
      ]
     }
