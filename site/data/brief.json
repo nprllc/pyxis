@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T16:54:42+01:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T16:49:31+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,29 +10,65 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms (en anglais)",
+     "text": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-22/mozambique-says-imf-deal-held-up-by-civil-servant-reforms"
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
       }
      ]
     },
     {
-     "text": "More Software Firms Agree to Higher Funding Costs to Extend Debt (en anglais)",
+     "text": "US New-Home Sales Drop to Lowest Level Since September 2022 (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-22/more-software-firms-agree-to-higher-funding-costs-to-extend-debt"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022"
       }
      ]
     },
     {
-     "text": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño (en anglais)",
+     "text": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp (en anglais)",
      "sources": [
       {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/margin-costs-to-tumble-on-fed-rate-bets-in-us-clearing-revamp"
+      }
+     ]
+    },
+    {
+     "text": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html"
+      }
+     ]
+    },
+    {
+     "text": "Gold Slips as US Inflation Print Keeps Fed Hike Bets Alive (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks"
+      }
+     ]
+    },
+    {
+     "text": "US Stocks Climb Following Inflation Report: Markets Wrap (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates"
       }
      ]
     },
@@ -44,33 +80,6 @@
        "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1"
       }
      ]
-    },
-    {
-     "text": "China's record-low bond yields are stoking worries of a Japan-style stagnation (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
-      }
-     ]
-    },
-    {
-     "text": "Argentina taps China facility to ease debt repayment concerns (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers (en anglais)",
-     "sources": [
-      {
-       "name": "BCE",
-       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
-      }
-     ]
     }
    ]
   },
@@ -78,11 +87,56 @@
    "title": "Économie",
    "points": [
     {
-     "text": "L'éco du monde : Italie, les prix à la production s'envolent de 15 % sur un an – 22/12",
+     "text": "L'éco du monde : Indicateur du jour, l'indice PCE américain – 23/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-italie-les-prix-a-la-production-s-envolent-de-15-sur-un-an-22-12_EN-202612220482.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-indicateur-du-jour-l-indice-pce-americain-23-12_EN-202612230473.html"
+      }
+     ]
+    },
+    {
+     "text": "La baisse des prix du carburant ne suffit pas à réduire l'inflation aux États-Unis qui reste proche des 4% sur un an en novembre",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/la-baisse-des-prix-du-carburant-ne-suffit-pas-a-reduire-l-inflation-aux-etats-unis-qui-reste-proche-des-4-sur-un-an-en-novembre_AD-202612230445.html"
+      }
+     ]
+    },
+    {
+     "text": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print"
+      }
+     ]
+    },
+    {
+     "text": "La part la plus élevée au monde: Volodymyr Zelensky approuve le budget 2027 de l'Ukraine qui consacre 43% du PIB à la défense avec des dépenses militaires record",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/la-part-la-plus-elevee-au-monde-volodymyr-zelensky-approuve-le-budget-2027-de-l-ukraine-qui-consacre-43-du-pib-a-la-defense-avec-des-depenses-militaires-record_AD-202612230348.html"
+      }
+     ]
+    },
+    {
+     "text": "Japan’s megabanks are betting billions on India’s credit boom (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+      }
+     ]
+    },
+    {
+     "text": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html"
       }
      ]
     }
@@ -92,38 +146,29 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "IA : SAP se renforce en rachetant une licorne française – 22/12",
+     "text": "Marvell-Lumentum Advisers Set for More Than $200 Million Pay Day (en anglais)",
      "sources": [
       {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/ia-sap-se-renforce-en-rachetant-une-licorne-francaise-22-12_EN-202612220468.html"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/marvell-lumentum-advisers-set-for-more-than-200-million-pay-day"
       }
      ]
     },
     {
-     "text": "\"Récupérer un petit peu du chiffre d'affaires perdu\": les commerçants divisés sur la prolongation des soldes",
+     "text": "Le tabagisme recule dans le monde, pendant ce temps les fabricants de Marlboro et Camel veulent s’offrir les Gauloises et se diversifier dans les produits à la nicotine, une bataille à 40 milliards de dollars",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/consommation/recuperer-un-petit-peu-du-chiffre-d-affaires-perdu-les-commercants-divises-sur-la-prolongation-des-soldes_AD-202612220467.html"
+       "url": "https://www.bfmtv.com/economie/le-tabagisme-recule-dans-le-monde-pendant-ce-temps-les-fabricants-de-marlboro-et-camel-veulent-s-offrir-les-gauloises-et-se-diversifier-dans-les-produits-a-la-nicotine-une-bataille-a-38-milliards-de-dollars_AN-202612230411.html"
       }
      ]
     },
     {
-     "text": "Italian agribusiness group explores London IPO of international division (en anglais)",
+     "text": "Capex is set to slow. That is a potential warning sign for earnings (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Capital One to buy Cars.com for about $993 million (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+       "url": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4"
       }
      ]
     }
@@ -133,74 +178,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Les seuils techniques incontournables sur les marchés et les valeurs – 22/12",
+     "text": "Les seuils techniques incontournables sur les marchés et les valeurs – 23/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-22-12_EN-202612220492.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-23-12_EN-202612230481.html"
       }
      ]
     },
     {
-     "text": "Thème d'avenir : \"Cyberattaques : pour faire plaisir à vos proches à Noël, offrez-leur un antivirus...\" – 22/12",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/theme-d-avenir-cyberattaques-pour-faire-plaisir-a-vos-proches-a-noel-offrez-leur-un-antivirus-22-12_EN-202612220478.html"
-      }
-     ]
-    },
-    {
-     "text": "Chip stocks fall on US export curbs (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do? (en anglais)",
+     "text": "You could have over $400 in unused perks hiding in your subscriptions (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one. (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Christmas tree indicator points to cautious consumer spending (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
-      }
-     ]
-    },
-    {
-     "text": "Valeur ajoutée : Ils apprécient Groupe SFPI – 22/12",
+     "text": "Thème d'avenir : \"Investir dans les locomotives de train, pas que dans SpaceX !\" – 23/12",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/valeur-ajoutee-ils-apprecient-groupe-sfpi-22-12_EN-202612220469.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/theme-d-avenir-investir-dans-les-locomotives-de-train-pas-que-dans-space-x-23-12_EN-202612230476.html"
       }
      ]
     },
     {
-     "text": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007 (en anglais)",
+     "text": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Warren Asks Watchdog to Review Integrity of Statistical Agencies (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-23/warren-asks-watchdog-to-review-integrity-of-statistical-agencies"
+      }
+     ]
+    },
+    {
+     "text": "Valeur ajoutée : ils apprécient Do & Co – 23/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/valeur-ajoutee-ils-apprecient-do-co-23-12_EN-202612230467.html"
+      }
+     ]
+    },
+    {
+     "text": "Eurazeo pénalisé, prévoit un net repli de la valeur de son portefeuille cette année – 23/12",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/eurazeo-penalise-prevoit-un-net-repli-de-la-valeur-de-son-portefeuille-cette-annee-23-12_EN-202612230462.html"
       }
      ]
     }
