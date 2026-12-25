@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T16:44:19+01:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T16:45:44+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,29 +10,29 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm (en anglais)",
+     "text": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "China’s Central Bank Flags Bond-Market Risks After Yields Slide (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
       }
      ]
     },
     {
-     "text": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility (en anglais)",
+     "text": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027 (en anglais)",
      "sources": [
       {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
-      }
-     ]
-    },
-    {
-     "text": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027"
       }
      ]
     }
@@ -42,29 +42,29 @@
    "title": "Économie",
    "points": [
     {
-     "text": "L'intégrale des Experts du jeudi 24 décembre",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/les-experts/l-integrale-des-experts-du-jeudi-24-decembre_EN-202612240221.html"
-      }
-     ]
-    },
-    {
-     "text": "Carlsberg and Pernod chase growth in India with stock market listings (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+     "text": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
+       "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
+      }
+     ]
+    },
+    {
+     "text": "Ils ont dépassé les prévisions des économistes: le déficit commercial et la croissance des importations battent des records en Thaïlande, qui investit beaucoup dans l'IA",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/international/ils-ont-depasse-les-previsions-des-economistes-le-deficit-commercial-et-la-croissance-des-importations-battent-des-records-en-thailande-qui-investit-beaucoup-dans-l-ia_AV-202612250143.html"
+      }
+     ]
+    },
+    {
+     "text": "Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/international/les-investissements-s-effondrent-et-pesent-sur-sa-croissance-la-chine-s-engage-a-accelerer-ses-depenses-budgetaires-en-2027-pour-soutenir-l-economie_AN-202612250094.html"
       }
      ]
     }
@@ -74,65 +74,29 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group (en anglais)",
+     "text": "La télévision contrainte de se transformer pour éviter de disparaître",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo"
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
       }
      ]
     },
     {
-     "text": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties"
-      }
-     ]
-    },
-    {
-     "text": "L’Inde et l’Europe ont été devancées: le Bangladesh choisit la Chine afin de renforcer son armée avec 20 avions de chasse, pour un montant de 2,3 milliards de dollars",
+     "text": "Vers un retrait de la cote de l'ex-Casino au printemps prochain: après un report de quelques jours, Plesio annonce la signature de l'accord sur sa restructuration financière",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/defense/l-inde-et-l-europe-ont-ete-devancees-le-bangladesh-choisit-la-chine-afin-de-renforcer-son-armee-avec-20-avions-de-chasse-pour-un-montant-de-2-3-milliards-de-dollars_AV-202612240287.html"
+       "url": "https://www.bfmtv.com/economie/entreprises/la-dette-de-l-ex-casino-va-etre-reduite-de-plus-d-un-milliard-d-euros-apres-un-report-de-quelques-jours-plesio-annonce-la-signature-de-l-accord-sur-sa-restructuration-financiere_AD-202612240430.html"
       }
      ]
     },
     {
-     "text": "La cinquième offre pourrait être la bonne: le producteur de cigarettes Imperial Brands est prêt à soutenir un rachat à plus de 30 milliards de livres par ses rivaux Altria et Japan Tobacco",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/la-cinquieme-offre-pourrait-etre-la-bonne-le-producteur-de-cigarettes-imperial-brands-est-pret-a-soutenir-un-rachat-a-plus-de-30-milliards-de-livres-par-ses-rivaux-altria-et-japan-tobacco_AD-202612240196.html"
-      }
-     ]
-    },
-    {
-     "text": "The SpaceX moonshot | FT Film (en anglais)",
+     "text": "Former BP boss lined up as chair of trading house Mercuria (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Les bonnes affaires de la famille Trump, entre mélange des genres et enrichissement personnel",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html"
-      }
-     ]
-    },
-    {
-     "text": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html"
+       "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1"
       }
      ]
     }
@@ -142,56 +106,29 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one. (en anglais)",
+     "text": "Is it fair to ask a family member for a loan right before Christmas? (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart (en anglais)",
+     "text": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "National Sovereignty for Sale (en anglais)",
+     "text": "Il n’avait pas vu de touristes depuis le début de la guerre civile: l’aéroport international de Tripoli rouvre aux vols commerciaux après plus de dix ans de fermeture",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale"
-      }
-     ]
-    },
-    {
-     "text": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’ (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "LME Caps Key Aluminum Spread Further to Ease Historic Squeeze (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/entreprises/transports/il-n-avait-pas-vu-de-touristes-depuis-le-debut-de-la-guerre-civile-l-aeroport-international-de-tripoli-rouvre-aux-vols-commerciaux-apres-plus-de-dix-ans-de-fermeture_AD-202612250208.html"
       }
      ]
     },
@@ -205,11 +142,38 @@
      ]
     },
     {
-     "text": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+     "text": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart (en anglais)",
      "sources": [
       {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand"
+      }
+     ]
+    },
+    {
+     "text": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast) (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast"
       }
      ]
     }
