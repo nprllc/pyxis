@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T16:45:44+01:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T20:06:28+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,29 +10,47 @@
    "title": "Banques centrales et taux",
    "points": [
     {
+     "text": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash"
+      }
+     ]
+    },
+    {
+     "text": "From AI bets to oil shocks: Turbulent 2026 in six charts (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+      }
+     ]
+    },
+    {
+     "text": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+      }
+     ]
+    },
+    {
      "text": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
        "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "China’s Central Bank Flags Bond-Market Risks After Yields Slide (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
-      }
-     ]
-    },
-    {
-     "text": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027 (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027"
       }
      ]
     }
@@ -42,29 +60,38 @@
    "title": "Économie",
    "points": [
     {
-     "text": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
+     "text": "Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
+       "url": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html"
       }
      ]
     },
     {
-     "text": "Ils ont dépassé les prévisions des économistes: le déficit commercial et la croissance des importations battent des records en Thaïlande, qui investit beaucoup dans l'IA",
+     "text": "Japan’s megabanks are betting billions on India’s credit boom (en anglais)",
      "sources": [
       {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/ils-ont-depasse-les-previsions-des-economistes-le-deficit-commercial-et-la-croissance-des-importations-battent-des-records-en-thailande-qui-investit-beaucoup-dans-l-ia_AV-202612250143.html"
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
       }
      ]
     },
     {
-     "text": "Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie",
+     "text": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
      "sources": [
       {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/les-investissements-s-effondrent-et-pesent-sur-sa-croissance-la-chine-s-engage-a-accelerer-ses-depenses-budgetaires-en-2027-pour-soutenir-l-economie_AN-202612250094.html"
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html"
+      }
+     ]
+    },
+    {
+     "text": "Wall Street’s value stocks beat growth by widest margin in decades (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
       }
      ]
     }
@@ -74,29 +101,20 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "La télévision contrainte de se transformer pour éviter de disparaître",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
-      }
-     ]
-    },
-    {
-     "text": "Vers un retrait de la cote de l'ex-Casino au printemps prochain: après un report de quelques jours, Plesio annonce la signature de l'accord sur sa restructuration financière",
+     "text": "La France produit moins d'un tiers des médicaments qu'elle consomme: la relocalisation est un chantier à plusieurs milliards d'euros dont les résultats ne sont visibles qu'à long terme",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/la-dette-de-l-ex-casino-va-etre-reduite-de-plus-d-un-milliard-d-euros-apres-un-report-de-quelques-jours-plesio-annonce-la-signature-de-l-accord-sur-sa-restructuration-financiere_AD-202612240430.html"
+       "url": "https://www.bfmtv.com/economie/entreprises/industries/la-france-produit-moins-d-un-tiers-des-medicaments-qu-elle-consomme-la-relocalisation-est-un-chantier-a-plusieurs-milliards-d-euros-dont-les-resultats-ne-sont-visibles-qu-a-long-terme_AD-202612280246.html"
       }
      ]
     },
     {
-     "text": "Former BP boss lined up as chair of trading house Mercuria (en anglais)",
+     "text": "Private equity deal with corporate climate data group causes investor disquiet (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1"
+       "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1"
       }
      ]
     }
@@ -106,74 +124,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Is it fair to ask a family member for a loan right before Christmas? (en anglais)",
+     "text": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do? (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? (en anglais)",
+     "text": "It’s not just chips — how new controls on exports to China could hit the broader AI trade (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "Il n’avait pas vu de touristes depuis le début de la guerre civile: l’aéroport international de Tripoli rouvre aux vols commerciaux après plus de dix ans de fermeture",
+     "text": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities"
+      }
+     ]
+    },
+    {
+     "text": "L'intégrale de BFM Bourse du lundi 28 décembre",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/transports/il-n-avait-pas-vu-de-touristes-depuis-le-debut-de-la-guerre-civile-l-aeroport-international-de-tripoli-rouvre-aux-vols-commerciaux-apres-plus-de-dix-ans-de-fermeture_AD-202612250208.html"
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-integrale-de-bfm-bourse-du-lundi-28-decembre_EN-202612280419.html"
       }
      ]
     },
     {
-     "text": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’? (en anglais)",
+     "text": "On refait la séance : Stellantis, une année noire en bourse – 28/12",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/on-refait-la-seance-frappes-a-cuba-quel-impact-sur-les-marches-28-12_EN-202612280392.html"
       }
      ]
     },
     {
-     "text": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand (en anglais)",
+     "text": "Hedge Funds Privately Meet Trump Officials While Betting on Deals (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals"
       }
      ]
     },
     {
-     "text": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast) (en anglais)",
+     "text": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories"
       }
      ]
     }
