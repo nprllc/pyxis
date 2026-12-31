@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T17:10:12+01:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T17:27:40+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,47 +10,47 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "Il coûte près de 38.000 euros par mois: la Haute autorité de santé donne son feu vert pour le remboursement du tant attendu médicament contre le cancer du pancréas",
+     "text": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst (en anglais)",
      "sources": [
       {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/entreprises/industries/il-coute-pres-de-38-000-euros-par-mois-le-tant-attendu-medicament-contre-le-cancer-du-pancreas-recoit-un-avis-favorable-au-remboursement-de-la-part-de-la-haute-autorite-de-sante_AD-202612300368.html"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak"
       }
      ]
     },
     {
-     "text": "BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom (en anglais)",
+     "text": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates"
       }
      ]
     },
     {
-     "text": "Dollar Caps Best Year Since 2024 as Investors See More Gains (en anglais)",
+     "text": "US stocks slip after Fed minutes hint at further rate rises (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains"
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
       }
      ]
     },
     {
-     "text": "Gold Steadies as Traders Look to Fed Minutes for Clues on Rates (en anglais)",
+     "text": "Prediction market traders are split on rate outlook for 2027 (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk"
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
       }
      ]
     },
     {
-     "text": "Stocks Weaken Into Year-End With Fed Minutes Ahead: Markets Wrap (en anglais)",
+     "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (en anglais)",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
+       "name": "CNBC Marchés",
+       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
       }
      ]
     }
@@ -60,47 +60,65 @@
    "title": "Économie",
    "points": [
     {
-     "text": "The secret to value stocks’ blowout success in 2026 came from an unlikely source (en anglais)",
+     "text": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories"
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
       }
      ]
     },
     {
-     "text": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data"
-      }
-     ]
-    },
-    {
-     "text": "US Stocks Slip With Tech Down on Mounting AI-Related Jitters (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross"
-      }
-     ]
-    },
-    {
-     "text": "En Espagne, les prix des carburants baissent: l'inflation recule à 3,5% sur un an en décembre",
+     "text": "Freinée par une demande intérieure atone, la croissance de la Chine ralentit à 4,6% en 2026 et dépend davantage des exportations",
      "sources": [
       {
        "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/en-espagne-les-prix-des-carburants-baissent-l-inflation-recule-a-3-5-sur-un-an-en-decembre_AD-202612300256.html"
+       "url": "https://www.bfmtv.com/economie/international/freinee-par-une-demande-interieure-atone-la-croissance-de-la-chine-ralentit-a-4-6-en-2026-et-depend-davantage-des-exportations_AV-202612310338.html"
       }
      ]
     },
     {
-     "text": "2026 was a pivotal year for prediction markets. What awaits them in 2027 (en anglais)",
+     "text": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears (en anglais)",
      "sources": [
       {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears"
+      }
+     ]
+    },
+    {
+     "text": "Droits de douane de Trump",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/international/droits-de-douane-de-trump_DN-202504040609.html"
+      }
+     ]
+    },
+    {
+     "text": "De nouvelles surtaxes qui font flamber les cours du métal: Donald Trump impose 15% de droits de douane sur le cuivre dès le 1er janvier et 30% en 2028",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/international/de-nouvelles-surtaxes-qui-font-flamber-les-cours-du-metal-donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre-des-le-1er-janvier-et-30-en-2028_AD-202612310278.html"
+      }
+     ]
+    },
+    {
+     "text": "Copper surges after Trump imposes new tariff (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "China's factory activity contracts for a third straight month (en anglais)",
+     "sources": [
+      {
+       "name": "CNBC Économie",
+       "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
       }
      ]
     }
@@ -110,20 +128,11 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "Wall Street banks shrug off IPO trading weakness with fee bonanza (en anglais)",
+     "text": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way (en anglais)",
      "sources": [
       {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "En Côte d’Ivoire, derrière le cacao labellisé, une grande confusion",
-     "sources": [
-      {
-       "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html"
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
       }
      ]
     }
@@ -133,74 +142,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "The ‘K’ Comes for Corporate America (en anglais)",
+     "text": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches"
       }
      ]
     },
     {
-     "text": "Learn how to moneymaxx in the new year (en anglais)",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories"
-      }
-     ]
-    },
-    {
-     "text": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt (en anglais)",
+     "text": "The AI Story Is Getting Weird (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-30/codelco-s-latest-output-drop-puts-reduced-copper-target-in-doubt"
+       "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird"
       }
      ]
     },
     {
-     "text": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s (en anglais)",
+     "text": "Oil rises as Trump considers new strikes on Iran (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+      }
+     ]
+    },
+    {
+     "text": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news. (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin (en anglais)",
+     "text": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-30/csn-unlocks-1-2-billion-ahead-of-cement-sale-to-china-s-huaxin"
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west"
+      }
+     ]
+    },
+    {
+     "text": "US Private School Borrowing Hits Near-Record $620 Million in 2026 (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026"
+      }
+     ]
+    },
+    {
+     "text": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability"
+      }
+     ]
+    },
+    {
+     "text": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories"
       }
      ]
     }
