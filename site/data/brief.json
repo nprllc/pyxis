@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T17:27:40+01:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T17:44:33+01:00",
  "mode": "press",
  "author": "Revue automatique (sans IA)",
  "headline": "Revue de presse du matin",
@@ -10,47 +10,56 @@
    "title": "Banques centrales et taux",
    "points": [
     {
-     "text": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst (en anglais)",
+     "text": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026 (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak"
+       "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
       }
      ]
     },
     {
-     "text": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap (en anglais)",
+     "text": "Le taux de chômage dans le secteur financier est au plus haut depuis plus de 30 ans: après avoir subi le naufrage de Crédit Suisse, les banquiers helvétiques en première ligne face à l'essor de l'intelligence artificiell",
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates"
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/international/le-taux-de-chomage-dans-le-secteur-financier-est-au-plus-haut-depuis-plus-de-30-ans-apres-avoir-subi-le-naufrage-de-credit-suisse-les-banquiers-helvetiques-en-premiere-ligne-face-a-l-essor-de-l-intelligence-artificielle_AN-202701010262.html"
       }
      ]
     },
     {
-     "text": "US stocks slip after Fed minutes hint at further rate rises (en anglais)",
+     "text": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window"
+      }
+     ]
+    },
+    {
+     "text": "Washington augmente les droits de douane sur les véhicules provenant du Canada ; Ottawa dénonce des mesures « injustifiées »",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+      }
+     ]
+    },
+    {
+     "text": "US stocks post slim gains in worst year since 2022 (en anglais)",
      "sources": [
       {
        "name": "Financial Times",
-       "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "Prediction market traders are split on rate outlook for 2027 (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
-      }
-     ]
-    },
-    {
-     "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Marchés",
-       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+       "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1"
       }
      ]
     }
@@ -60,11 +69,47 @@
    "title": "Économie",
    "points": [
     {
+     "text": "Ghana Picks Chinese Firm to Build $3 Billion Expressway (en anglais)",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway"
+      }
+     ]
+    },
+    {
+     "text": "\"Le Canada a profité des États-Unis pendant de très, très nombreuses années\": Donald Trump impose des droits de douane de 35% sur les voitures canadiennes, Ottawa dénonce des mesures \"totalement injustifiées\" et menace d",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/international/le-canada-a-profite-des-etats-unis-pendant-de-tres-tres-nombreuses-annees-donald-trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-totalement-injustifiees-et-menace-de-repliquer_AD-202701010128.html"
+      }
+     ]
+    },
+    {
      "text": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
      "sources": [
       {
        "name": "Le Monde Économie",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
+       "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
+      }
+     ]
+    },
+    {
+     "text": "Hausse du prix du gaz, évolution du DPE, nouveau calcul des loyers impayés, modification des règles du cumul emploi-retraite... Tout ce qui change au 1er janvier",
+     "sources": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/economie-social/hausse-du-prix-du-gaz-evolution-du-dpe-nouveau-calcul-des-loyers-impayes-modification-des-regles-du-cumul-emploi-retraite-tout-ce-qui-change-au-1er-janvier_AV-202701010047.html"
+      }
+     ]
+    },
+    {
+     "text": "Copper surges after Trump imposes new tariff (en anglais)",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
       }
      ]
     },
@@ -78,7 +123,7 @@
      ]
     },
     {
-     "text": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears (en anglais)",
+     "text": "Stocks Close Out Year With Worst Final Trading Day Since 2015 (en anglais)",
      "sources": [
       {
        "name": "Bloomberg",
@@ -94,33 +139,6 @@
        "url": "https://www.bfmtv.com/economie/international/droits-de-douane-de-trump_DN-202504040609.html"
       }
      ]
-    },
-    {
-     "text": "De nouvelles surtaxes qui font flamber les cours du métal: Donald Trump impose 15% de droits de douane sur le cuivre dès le 1er janvier et 30% en 2028",
-     "sources": [
-      {
-       "name": "BFM Business",
-       "url": "https://www.bfmtv.com/economie/international/de-nouvelles-surtaxes-qui-font-flamber-les-cours-du-metal-donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre-des-le-1er-janvier-et-30-en-2028_AD-202612310278.html"
-      }
-     ]
-    },
-    {
-     "text": "Copper surges after Trump imposes new tariff (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "China's factory activity contracts for a third straight month (en anglais)",
-     "sources": [
-      {
-       "name": "CNBC Économie",
-       "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
-      }
-     ]
     }
    ]
   },
@@ -128,11 +146,11 @@
    "title": "Entreprises et secteurs",
    "points": [
     {
-     "text": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way (en anglais)",
+     "text": "Indonesia Launches New Export System to Boost Trade Oversight (en anglais)",
      "sources": [
       {
-       "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight"
       }
      ]
     }
@@ -142,74 +160,74 @@
    "title": "Marchés",
    "points": [
     {
-     "text": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches"
-      }
-     ]
-    },
-    {
-     "text": "The AI Story Is Getting Weird (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird"
-      }
-     ]
-    },
-    {
-     "text": "Oil rises as Trump considers new strikes on Iran (en anglais)",
-     "sources": [
-      {
-       "name": "Financial Times",
-       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
-      }
-     ]
-    },
-    {
-     "text": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news. (en anglais)",
+     "text": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year? (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
       }
      ]
     },
     {
-     "text": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west"
-      }
-     ]
-    },
-    {
-     "text": "US Private School Borrowing Hits Near-Record $620 Million in 2026 (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026"
-      }
-     ]
-    },
-    {
-     "text": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability (en anglais)",
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability"
-      }
-     ]
-    },
-    {
-     "text": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations (en anglais)",
+     "text": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? (en anglais)",
      "sources": [
       {
        "name": "MarketWatch",
-       "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories"
+       "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious? (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do? (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+     "sources": [
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
+      }
+     ]
+    },
+    {
+     "text": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
+      }
+     ]
+    },
+    {
+     "text": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait? (en anglais)",
+     "sources": [
+      {
+       "name": "MarketWatch",
+       "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories"
       }
      ]
     }
